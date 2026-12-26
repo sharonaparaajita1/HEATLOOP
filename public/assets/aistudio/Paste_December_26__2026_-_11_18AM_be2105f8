@@ -1,0 +1,1139 @@
+# MASTER DEVELOPMENT PROMPT — HEATLOOP
+## Circular Heat & Water Resource Optimization for Sustainable AI Infrastructure
+
+Act as a senior full-stack software engineer, sustainability systems engineer, data-center infrastructure specialist, mathematical optimization researcher, and premium UI/UX designer.
+
+Your task is to DESIGN AND BUILD a complete, functional, professional-grade web application named **HEATLOOP**.
+
+This is an upgraded and more technically focused evolution of EcoBalance.
+
+Do not merely create a website prototype, landing page, or collection of static dashboards. Build an interconnected, working software-based simulation and mathematical optimization platform.
+
+Every major module must have functional calculations, interactive inputs, dynamic outputs, visualizations, and connections to the central optimization engine.
+
+---
+
+# 1. PROJECT IDENTITY
+
+**Product Name:** HEATLOOP
+
+**Tagline:** Circular Heat & Water Resource Optimization for Sustainable AI Infrastructure.
+
+**Project Category:** Sustainable Infrastructure Technology / Circular Resource Management / Data Center Optimization.
+
+**Core Concept:**
+
+HEATLOOP is a non-AI, software-based resource management and optimization platform designed for sustainable AI data centers.
+
+It integrates thermal monitoring, waste heat recovery, adaptive cooling analysis, circular water management, energy efficiency, and environmental impact assessment into one interconnected mathematical optimization system.
+
+Its objective is to identify infrastructure configurations that reduce:
+
+- Electricity consumption.
+- Cooling energy demand.
+- Freshwater consumption.
+- Carbon emissions.
+- Operational expenditure.
+- Thermal resource wastage.
+
+While maintaining safe operating temperatures, cooling capacity, and infrastructure performance.
+
+**IMPORTANT:**
+
+HEATLOOP MUST BE A NON-AI PLATFORM.
+
+Do not implement artificial intelligence, machine learning, generative AI, AI chatbots, or LLM-based recommendations.
+
+All calculations and decisions must use:
+- Mathematical equations.
+- Engineering principles.
+- Numerical methods.
+- Statistical analysis.
+- Linear programming.
+- Multi-objective optimization.
+- Constraint-based optimization.
+- Deterministic simulation algorithms.
+
+Clearly distinguish simulated values, user-entered measurements, and actual sensor readings.
+
+---
+
+# 2. TECHNOLOGY STACK
+
+Build the application using:
+
+- Python as the main programming language.
+- Streamlit for the complete web interface.
+- NumPy for numerical calculations.
+- SciPy for mathematical optimization.
+- Pandas for data processing.
+- Plotly for interactive charts.
+- SQLite for storing simulation history and user configurations.
+- ReportLab for PDF report generation.
+
+Optional:
+- ESP32 sensor integration.
+- Temperature sensors.
+- Humidity sensors.
+- Water flow sensors.
+- External CSV data imports.
+
+Use a modular and maintainable architecture.
+
+Suggested structure:
+
+HEATLOOP/
+│
+├── app.py
+├── config.py
+├── requirements.txt
+│
+├── modules/
+│   ├── dashboard.py
+│   ├── thermal_engine.py
+│   ├── heat_recovery.py
+│   ├── cooling_optimizer.py
+│   ├── water_management.py
+│   ├── energy_intelligence.py
+│   ├── environmental_impact.py
+│   ├── optimization_engine.py
+│   ├── scenario_simulator.py
+│   ├── digital_twin.py
+│   ├── benchmarking.py
+│   ├── alerts.py
+│   └── reports.py
+│
+├── calculations/
+│   ├── thermal_models.py
+│   ├── cooling_models.py
+│   ├── water_models.py
+│   ├── energy_models.py
+│   ├── carbon_models.py
+│   └── optimization_models.py
+│
+├── database/
+│   ├── database.py
+│   └── schema.py
+│
+├── assets/
+│   └── logo.png
+│
+└── README.md
+
+You may modify the architecture when necessary, but preserve modular separation between the user interface, calculation engines, optimization algorithms, and data storage.
+
+---
+
+# 3. DESIGN AND USER EXPERIENCE
+
+Create a premium, futuristic, sophisticated environmental engineering dashboard.
+
+The visual design should feel like a combination of:
+- Enterprise infrastructure monitoring software.
+- Advanced engineering control centers.
+- Environmental analytics platforms.
+- Digital twin monitoring applications.
+
+## Colour palette
+
+Primary: Deep Emerald Green.
+Secondary: Teal.
+Accent: Electric Lime.
+Background: Dark Charcoal and Deep Green.
+Alternative theme: Clean White with Emerald accents.
+
+Use:
+- Modern typography such as Inter or Manrope.
+- Smooth transitions.
+- Rounded dashboard cards.
+- Professional icons.
+- Subtle gradients.
+- Interactive charts.
+- Attractive resource-flow diagrams.
+- Clear visual hierarchies.
+- Consistent spacing.
+- Responsive layouts.
+
+Create both dark and light themes with a functional theme switcher.
+
+Avoid:
+- Generic template-looking websites.
+- Excessive gradients.
+- Cartoon-style illustrations.
+- Overcrowded dashboards.
+- Unnecessary animations.
+- Static charts pretending to show live data.
+
+Use a polished, professional design suitable for an international sustainability technology hackathon.
+
+---
+
+# 4. APPLICATION NAVIGATION
+
+Create a professional sidebar with the following sections:
+
+1. Overview Dashboard
+2. Thermal Intelligence
+3. Waste Heat Recovery
+4. Adaptive Cooling Optimization
+5. Circular Water Management
+6. Energy Intelligence
+7. Environmental Impact
+8. Whole-System Optimization
+9. Scenario Simulator
+10. Digital Twin
+11. Sustainability Benchmarking
+12. Infrastructure Audit
+13. Live Monitoring
+14. Reports & Analytics
+15. Simulation History
+16. Settings
+
+Every navigation item must open its corresponding functional page.
+
+Do not create dead navigation links.
+
+---
+
+# 5. MODULE 1 — OVERVIEW DASHBOARD
+
+Build the central command center.
+
+Display the following metrics:
+
+- Total electricity consumption (kWh).
+- Total thermal energy generated (kWh thermal).
+- Recoverable waste heat.
+- Successfully recovered heat.
+- Cooling electricity consumption.
+- Freshwater consumption (litres).
+- Recycled water percentage.
+- Carbon emissions (kg CO2e).
+- Estimated operational costs.
+- Power Usage Effectiveness (PUE).
+- Water Usage Effectiveness (WUE).
+- Infrastructure sustainability score.
+
+Include:
+
+### Interactive visualizations
+
+1. Electricity consumption trend.
+2. Heat generation versus heat recovery.
+3. Water consumption versus water reuse.
+4. Carbon emission distribution.
+5. Cooling efficiency comparison.
+6. Operational expenditure breakdown.
+7. Resource utilization chart.
+8. Infrastructure performance indicators.
+
+Add:
+
+- Daily, weekly, monthly and yearly filters.
+- Before-and-after optimization comparison.
+- Current infrastructure status.
+- Environmental performance score.
+- Resource efficiency score.
+- Alerts and warnings.
+- Recent simulation activity.
+
+All dashboard metrics must be calculated using the underlying modules.
+
+Never use unrelated hardcoded numbers.
+
+---
+
+# 6. MODULE 2 — THERMAL INTELLIGENCE ENGINE
+
+Develop a mathematical thermal analysis engine.
+
+Allow users to enter:
+
+- Number of servers.
+- Number of GPUs.
+- Average server power consumption.
+- GPU power consumption, if separately modelled.
+- CPU utilization.
+- GPU utilization.
+- Ambient temperature.
+- Server inlet temperature.
+- Server outlet temperature.
+- Maximum allowable operating temperature.
+- Number of racks.
+
+Calculate:
+
+1. Total server power.
+2. Total GPU power where separately modelled.
+3. Total electrical input.
+4. Estimated heat generation.
+5. Thermal load.
+6. Required cooling capacity.
+7. Temperature differential.
+8. Heat distribution.
+9. Rack-wise thermal load.
+10. Thermal efficiency.
+
+Use appropriate engineering equations and explain the assumptions.
+
+Include:
+
+- Thermal heat map.
+- Rack-level monitoring.
+- Temperature distribution chart.
+- Thermal load graph.
+- Hotspot identification.
+- Temperature threshold alerts.
+- Cooling demand estimation.
+
+Use physically meaningful units and avoid double-counting server power.
+
+---
+
+# 7. MODULE 3 — WASTE HEAT RECOVERY
+
+Build a complete waste heat recovery simulation engine.
+
+Calculate:
+
+- Total waste heat generated.
+- Recoverable heat.
+- Heat exchanger efficiency.
+- Heat recovery potential.
+- Heat recovery losses.
+- Recovered thermal energy.
+- Reusable thermal energy.
+- Heat recovery percentage.
+
+Allow users to modify:
+
+- Heat recovery efficiency.
+- Heat exchanger effectiveness.
+- Recovery system capacity.
+- Thermal storage capacity.
+- Heat reuse demand.
+- Operating hours.
+
+Include potential heat reuse applications:
+
+1. Building heating.
+2. Water preheating.
+3. Industrial heating.
+4. Domestic hot water.
+5. Nearby facility heating.
+6. Thermal energy storage.
+
+Create a visual heat-flow diagram:
+
+SERVER HEAT GENERATION
+↓
+HEAT CAPTURE
+↓
+HEAT EXCHANGER
+↓
+RECOVERED THERMAL ENERGY
+↓
+THERMAL STORAGE / DIRECT REUSE
+↓
+USEFUL ENERGY OUTPUT
+
+Display:
+
+- Generated heat.
+- Recovered heat.
+- Reused heat.
+- Unrecovered heat.
+- Heat losses.
+
+Show financial and environmental benefits where applicable.
+
+Do not assume all recovered heat is automatically useful. Account for temperature grade, heat exchanger losses, recovery capacity, and actual heat demand.
+
+---
+
+# 8. MODULE 4 — ADAPTIVE COOLING OPTIMIZATION
+
+Build a cooling technology comparison and optimization module.
+
+Include:
+
+1. Conventional air cooling.
+2. Direct liquid cooling.
+3. Immersion cooling.
+4. Hybrid cooling.
+
+For each configuration calculate or estimate:
+
+- Cooling electricity demand.
+- Cooling capacity.
+- Cooling efficiency.
+- Cooling operating cost.
+- Water consumption.
+- Temperature compliance.
+- Infrastructure requirements.
+
+Allow users to modify:
+
+- Cooling technology.
+- Cooling load.
+- Ambient temperature.
+- Cooling efficiency.
+- Pump electricity consumption.
+- Cooling system capacity.
+- Water consumption rate.
+
+Include:
+
+- Cooling comparison dashboard.
+- Cooling energy savings.
+- Temperature compliance analysis.
+- Cooling configuration comparison.
+- Recommended feasible cooling configuration.
+
+The recommendations must be generated from calculated performance and user-selected priorities.
+
+Never claim that one cooling technology is universally superior.
+
+---
+
+# 9. MODULE 5 — CIRCULAR WATER MANAGEMENT
+
+Build a complete water circulation and reuse simulation.
+
+Inputs:
+
+- Initial freshwater supply.
+- Cooling water demand.
+- Water circulation rate.
+- Recycling efficiency.
+- Treatment efficiency.
+- Evaporation losses.
+- Leakage losses.
+- Water treatment capacity.
+- Reuse capacity.
+
+Calculate:
+
+- Total water demand.
+- Freshwater requirement.
+- Recycled water availability.
+- Reused water.
+- Water treatment losses.
+- Evaporation losses.
+- Leakage losses.
+- Net freshwater consumption.
+- Water reuse percentage.
+- Water efficiency.
+
+Create an interactive circular water flow diagram:
+
+FRESHWATER INPUT
+↓
+COOLING SYSTEM
+↓
+WATER COLLECTION
+↓
+WATER TREATMENT
+↓
+WATER RECYCLING
+↓
+REUSE IN COOLING
+↓
+FRESHWATER TOP-UP
+
+Include:
+
+- Water balance visualization.
+- Water loss analysis.
+- Freshwater versus recycled water chart.
+- Water efficiency score.
+- Water conservation calculator.
+- Water reuse scenarios.
+- Water shortage simulation.
+
+Ensure that water mass balance is maintained.
+
+Never count the same recycled water as a new freshwater saving multiple times.
+
+---
+
+# 10. MODULE 6 — ENERGY INTELLIGENCE
+
+Build an integrated electricity analysis engine.
+
+Calculate:
+
+- Total facility electricity.
+- IT equipment electricity.
+- Cooling electricity.
+- Pump electricity.
+- Auxiliary electricity.
+- Total energy expenditure.
+- Energy consumption per operating hour.
+- PUE.
+
+Include:
+
+### Renewable Energy Integration
+
+Allow users to configure:
+
+- Solar electricity contribution.
+- Grid electricity contribution.
+- Renewable energy percentage.
+- Electricity tariff.
+- Grid carbon intensity.
+
+Calculate:
+
+- Renewable energy contribution.
+- Grid electricity demand.
+- Electricity cost.
+- Carbon emissions from electricity.
+- Potential energy savings.
+
+Include:
+
+- Energy consumption trends.
+- Energy distribution charts.
+- Renewable contribution charts.
+- Electricity cost calculator.
+- Peak demand analysis.
+- Energy efficiency comparison.
+
+---
+
+# 11. MODULE 7 — ENVIRONMENTAL IMPACT CALCULATOR
+
+Build a consolidated environmental impact assessment.
+
+Calculate:
+
+- Total electricity-related emissions.
+- Total operational carbon emissions.
+- Carbon intensity.
+- Freshwater consumption.
+- Water reuse benefits.
+- Heat recovery benefits.
+- Electricity savings.
+- Carbon reduction.
+- Environmental performance indicators.
+
+Allow users to specify:
+
+- Grid emission factor.
+- Electricity tariff.
+- Water tariff.
+- Operating hours.
+- Reporting period.
+
+Show:
+
+- Carbon footprint breakdown.
+- Before-and-after carbon emissions.
+- Water conservation.
+- Energy conservation.
+- Heat recovery benefits.
+- Estimated operating cost savings.
+
+Use appropriate emissions boundaries.
+
+Avoid double-counting carbon savings from recovered heat if they are already reflected in reduced purchased electricity or heating energy.
+
+---
+
+# 12. MODULE 8 — WHOLE-SYSTEM OPTIMIZATION ENGINE
+
+THIS IS THE MOST IMPORTANT MODULE.
+
+Build a genuinely functional mathematical optimization engine connecting all other modules.
+
+Do not create a page that merely displays recommendations.
+
+It must execute an optimization algorithm and return calculated results.
+
+### Optimization objectives
+
+Minimize:
+
+1. Total electricity consumption.
+2. Freshwater demand.
+3. Carbon emissions.
+4. Operating expenditure.
+5. Unrecovered thermal energy.
+
+Maximize:
+
+1. Waste heat recovery.
+2. Water reuse.
+3. Overall resource efficiency.
+
+### Constraints
+
+- Server temperature must remain within the specified safe operating limit.
+- Cooling capacity must meet thermal demand.
+- Heat recovery must not exceed available recoverable heat.
+- Water reuse must not exceed available treated water.
+- Water circulation must maintain mass balance.
+- Infrastructure capacity must be respected.
+- Energy demand must remain feasible.
+- Operating configurations must be physically realistic.
+
+### Optimization methods
+
+Use SciPy optimization methods and appropriate mathematical techniques.
+
+Implement:
+
+- Weighted multi-objective optimization.
+- Constraint-based optimization.
+- Linear optimization where applicable.
+- Pareto analysis for competing objectives.
+- Feasibility checks.
+
+Provide user-adjustable optimization priorities.
+
+For example:
+
+A user can prioritize:
+- Lowest electricity consumption.
+- Lowest freshwater demand.
+- Lowest carbon emissions.
+- Lowest operating cost.
+- Balanced sustainability.
+
+### Results
+
+Display:
+
+- Baseline infrastructure configuration.
+- Optimized configuration.
+- Electricity savings.
+- Water savings.
+- Carbon reduction.
+- Heat recovery improvement.
+- Cost savings.
+- Constraint compliance.
+- Optimization status.
+
+Provide a clear explanation of which variables changed and why.
+
+Show the Pareto trade-off between competing environmental and financial objectives.
+
+Never report an optimized result as successful if the solver failed or constraints were violated.
+
+If no feasible solution exists, explain the reason and identify the limiting constraints.
+
+---
+
+# 13. MODULE 9 — WHAT-IF SCENARIO SIMULATOR
+
+Create an interactive simulation laboratory.
+
+Users should be able to change:
+
+- Server utilization.
+- Server count.
+- Cooling configuration.
+- Heat recovery efficiency.
+- Water recycling efficiency.
+- Renewable energy contribution.
+- Electricity tariff.
+- Water availability.
+- Ambient temperature.
+- Operating hours.
+
+Provide ready-made scenarios:
+
+1. Normal operation.
+2. High computing demand.
+3. High ambient temperature.
+4. Water shortage.
+5. Renewable energy expansion.
+6. Improved heat recovery.
+7. Cooling technology replacement.
+8. Maximum circular resource recovery.
+
+Display live recalculated results for every scenario.
+
+Include:
+
+- Baseline versus scenario comparison.
+- Multi-scenario comparison.
+- Resource savings.
+- Cost changes.
+- Carbon changes.
+- Constraint violations.
+- Scenario save and reload.
+
+Users must be able to experiment without modifying their saved baseline.
+
+---
+
+# 14. MODULE 10 — DIGITAL TWIN
+
+Create an interactive 2D digital representation of a sustainable data center.
+
+Display:
+
+- Server racks.
+- Cooling infrastructure.
+- Heat exchangers.
+- Water circulation pipes.
+- Water treatment system.
+- Thermal storage.
+- Energy distribution.
+- Renewable energy sources.
+
+Use colour-coded visual states:
+
+- Green: Normal.
+- Yellow: Warning.
+- Red: Critical.
+- Blue: Water circulation.
+- Orange: Heat flow.
+
+When users select a component, show:
+
+- Component information.
+- Energy consumption.
+- Temperature.
+- Operating status.
+- Resource utilization.
+- Efficiency.
+
+The digital twin must update when simulation inputs change.
+
+A sophisticated 2D visualization is preferred over an incomplete 3D model.
+
+---
+
+# 15. MODULE 11 — SUSTAINABILITY BENCHMARKING
+
+Include infrastructure benchmarking.
+
+Calculate:
+
+- Power Usage Effectiveness (PUE).
+- Water Usage Effectiveness (WUE).
+- Heat recovery efficiency.
+- Water reuse ratio.
+- Renewable energy contribution.
+- Carbon intensity.
+- Energy efficiency.
+
+Allow comparisons between:
+
+- Baseline configuration.
+- Optimized configuration.
+- User-defined configurations.
+
+Provide reference benchmarks only when their source and applicability are identified.
+
+Clearly distinguish external standards, industry reference values and HEATLOOP-generated performance scores.
+
+---
+
+# 16. MODULE 12 — INFRASTRUCTURE AUDIT
+
+Create a comprehensive sustainability audit.
+
+Users enter their infrastructure details.
+
+The application generates an audit covering:
+
+- Energy efficiency.
+- Thermal efficiency.
+- Cooling efficiency.
+- Water management.
+- Heat recovery opportunities.
+- Carbon footprint.
+- Resource wastage.
+- Operating expenditure.
+- Optimization potential.
+
+Provide:
+
+- Infrastructure sustainability score.
+- Areas requiring improvement.
+- Quantified resource wastage.
+- Feasible optimization opportunities.
+- Suggested infrastructure configurations.
+
+Allow users to export the audit as a report.
+
+---
+
+# 17. MODULE 13 — LIVE MONITORING
+
+Create a live monitoring interface.
+
+Support two modes:
+
+### Simulation Mode
+
+Use deterministic simulated readings with clear SIMULATED labels.
+
+### Sensor Mode
+
+Provide an optional ESP32 integration interface.
+
+Allow sensor inputs for:
+
+- Server temperature.
+- Ambient temperature.
+- Humidity.
+- Water flow rate.
+- Cooling system temperature.
+
+Include:
+
+- Sensor connection status.
+- Latest reading.
+- Timestamp.
+- Sensor history.
+- Threshold alerts.
+- Missing sensor data warnings.
+
+Do not fabricate actual sensor readings.
+
+If hardware is not connected, the system must clearly show simulation mode.
+
+---
+
+# 18. MODULE 14 — ALERT AND WARNING SYSTEM
+
+Create a rule-based monitoring system.
+
+Generate alerts for:
+
+- Excessive server temperature.
+- Cooling capacity shortage.
+- High electricity demand.
+- Excessive water losses.
+- Low water reuse.
+- Heat recovery inefficiency.
+- Water shortage.
+- Infrastructure constraint violations.
+
+Each alert should contain:
+
+- Alert title.
+- Severity.
+- Triggering measurement.
+- Configured threshold.
+- Timestamp.
+- Suggested corrective action.
+
+Allow users to customize thresholds.
+
+---
+
+# 19. MODULE 15 — REPORTS AND ANALYTICS
+
+Create a professional reporting center.
+
+Generate downloadable PDF reports containing:
+
+1. HEATLOOP project information.
+2. Infrastructure configuration.
+3. Baseline measurements.
+4. Thermal analysis.
+5. Heat recovery analysis.
+6. Cooling analysis.
+7. Water analysis.
+8. Energy analysis.
+9. Carbon assessment.
+10. Optimization results.
+11. Before-and-after comparison.
+12. Environmental benefits.
+13. Cost analysis.
+14. Charts and visualizations.
+15. Model assumptions and limitations.
+
+Support CSV exports for simulation data.
+
+Include reporting periods:
+
+- Daily.
+- Weekly.
+- Monthly.
+- Custom date range.
+
+Make all reports professionally formatted.
+
+---
+
+# 20. MODULE 16 — SIMULATION HISTORY
+
+Use SQLite to store:
+
+- Simulation ID.
+- Date and time.
+- User-defined configuration.
+- Baseline results.
+- Optimized results.
+- Scenario settings.
+- Optimization status.
+- Generated reports.
+
+Provide:
+
+- Simulation history.
+- Search.
+- Filtering.
+- Saved scenarios.
+- Reopen simulation.
+- Compare previous simulations.
+- Delete saved simulations with confirmation.
+
+---
+
+# 21. MODULE 17 — SETTINGS
+
+Provide:
+
+- Dark/light theme.
+- Measurement units.
+- Electricity tariff settings.
+- Water tariff settings.
+- Carbon emission factor.
+- Temperature limits.
+- Cooling preferences.
+- Optimization priorities.
+- Sensor configuration.
+- Data import settings.
+
+Use consistent units throughout the application.
+
+Support appropriate conversions between kW, kWh, °C, litres, m³ and kg CO2e.
+
+---
+
+# 22. MATHEMATICAL ACCURACY AND VALIDATION
+
+This is extremely important.
+
+The application must use scientifically reasonable equations.
+
+Implement and document calculations such as:
+
+### Thermal energy
+
+Q = m × Cp × ΔT
+
+### Electrical energy
+
+E = P × t
+
+### Heat recovery
+
+Recovered heat = Available recoverable heat × Recovery efficiency
+
+### Water reuse ratio
+
+Water reuse ratio = Reused water / Total cooling water demand × 100
+
+### Power Usage Effectiveness
+
+PUE = Total facility energy / IT equipment energy
+
+### Water Usage Effectiveness
+
+WUE = Annual data-center water usage / Annual IT equipment energy
+
+### Carbon emissions
+
+Carbon emissions = Electricity consumption × Grid emission factor
+
+Use consistent energy and time units.
+
+Where necessary, use additional engineering equations for heat exchangers, cooling loads, water balances, and pumping energy.
+
+### Validation rules
+
+- No negative physical consumption values.
+- No efficiency values above 100%.
+- No recovery of more heat than is available.
+- No reuse of more water than is available after treatment.
+- No cooling capacity below required demand in a feasible solution.
+- No operation above defined temperature constraints.
+- No division by zero.
+- No missing-value crashes.
+- No impossible optimization outputs.
+
+Use appropriate numerical tolerances and document modelling assumptions.
+
+---
+
+# 23. DATA AND SAMPLE INFRASTRUCTURE
+
+Provide a default demo dataset so the website is usable immediately.
+
+Create a configurable sample data-center infrastructure.
+
+Allow users to:
+
+- Load demo data.
+- Reset demo data.
+- Enter their own measurements.
+- Upload CSV datasets.
+- Change infrastructure configurations.
+
+Clearly label demo and simulated data.
+
+Do not present demo data as actual measurements from a real data center.
+
+---
+
+# 24. FUNCTIONALITY REQUIREMENTS
+
+This is a strict requirement.
+
+Every button must work.
+
+Every input must affect the appropriate calculations.
+
+Every graph must display actual calculated data.
+
+Every module must communicate with the central calculation and optimization system.
+
+Implement:
+
+- Functional navigation.
+- Dynamic forms.
+- Interactive sliders.
+- Input validation.
+- Recalculation on input changes.
+- Save simulation.
+- Load simulation.
+- Reset simulation.
+- Export CSV.
+- Download PDF.
+- Theme switching.
+- Interactive charts.
+- Scenario comparisons.
+
+Do not use placeholder buttons.
+
+Do not display fake loading animations.
+
+Do not hardcode optimization results.
+
+Do not use random numbers to simulate performance improvements.
+
+Use deterministic calculations and reproducible demo datasets.
+
+If a feature cannot be fully implemented, explicitly identify it rather than presenting a nonfunctional placeholder.
+
+---
+
+# 25. PERFORMANCE AND CODE QUALITY
+
+Ensure:
+
+- The application starts without errors.
+- All modules are connected.
+- No broken imports.
+- No missing dependencies.
+- No inconsistent variable names.
+- No calculation duplication.
+- No broken navigation.
+- Efficient Streamlit reruns.
+- Proper state management.
+- Persistent simulation storage.
+- Clear error handling.
+- Maintainable code.
+
+Use Streamlit session state appropriately.
+
+Separate calculation logic from visual components.
+
+Use caching only for appropriate reusable calculations.
+
+---
+
+# 26. FINAL TESTING
+
+Before declaring the application complete, test:
+
+1. Dashboard calculations.
+2. Thermal heat generation.
+3. Heat recovery calculations.
+4. Cooling comparison.
+5. Water balance.
+6. Electricity calculations.
+7. Carbon calculations.
+8. Whole-system optimization.
+9. Constraint handling.
+10. Scenario simulation.
+11. Digital twin updates.
+12. CSV import and export.
+13. PDF report generation.
+14. Simulation history.
+15. Theme switching.
+16. Navigation.
+17. Input validation.
+
+Check that changing a value in one module updates every dependent module.
+
+Verify that optimization results satisfy the engineering constraints.
+
+Provide a working README with:
+
+- Project overview.
+- Technology stack.
+- Installation instructions.
+- Dependencies.
+- Run instructions.
+- Module descriptions.
+- Mathematical models.
+- Assumptions.
+- Limitations.
+
+---
+
+# 27. FINAL DELIVERABLE
+
+I expect a complete working HEATLOOP application.
+
+It must contain:
+
+- Premium landing page.
+- Fully functional multi-page dashboard.
+- Six interconnected mathematical resource engines.
+- Whole-system optimization.
+- Scenario simulator.
+- Digital twin.
+- Sustainability benchmarking.
+- Infrastructure audit.
+- Live monitoring simulation.
+- Alert system.
+- Report generation.
+- Simulation history.
+- Responsive interface.
+
+The final product should look like a real environmental engineering software platform developed for enterprise data-center sustainability management.
+
+Do not stop after creating the landing page.
+
+Do not return only a plan or code snippets.
+
+Build the actual application, implement the modules, connect their calculations, run it, test it, fix errors and provide the complete project files.
+
+**PRIORITY ORDER IF DEVELOPMENT TIME OR TOKEN LIMITS ARE REACHED:**
+
+1. Functional application foundation.
+2. Thermal Intelligence.
+3. Waste Heat Recovery.
+4. Adaptive Cooling.
+5. Circular Water Management.
+6. Energy and Environmental Impact.
+7. Working Whole-System Optimization.
+8. Scenario Simulator.
+9. Overview Dashboard.
+10. Reports and remaining advanced features.
+
+The core application must remain fully functional even if optional sensor integration and advanced digital twin features are not completed.
+
+**FINAL INSTRUCTION: Build HEATLOOP as a real, interconnected mathematical sustainability optimization platform, not a decorative website.**

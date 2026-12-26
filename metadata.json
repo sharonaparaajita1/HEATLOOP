@@ -1,0 +1,6 @@
+{
+  "name": "HEATLOOP",
+  "description": "Circular Heat & Water Resource Optimization Platform for Sustainable AI Infrastructure. Deterministic non-AI mathematical modeling, thermal recovery, circular water mass balance, and constrained multi-objective optimization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
